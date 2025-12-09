@@ -3,34 +3,6 @@
   "WorkspaceRootPath": "G:\\KhoaCNTT\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\migrations\\20251205141002_adddiemthi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:migrations\\20251205141002_adddiemthi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\controllers\\diemthicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:controllers\\diemthicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\models\\diemthi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:models\\diemthi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\controllers\\lichthicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:controllers\\lichthicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\models\\lichhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:models\\lichhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\models\\lichthi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:models\\lichthi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -39,20 +11,72 @@
       "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:controllers\\tintuccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\khoacntt.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:khoacntt.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\controllers\\lichthicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:controllers\\lichthicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\controllers\\lichhoccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:controllers\\lichhoccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\models\\dto\\tintucuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:models\\dto\\tintucuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\models\\lichthi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:models\\lichthi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\controllers\\authinfocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:controllers\\authinfocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\controllers\\diemthicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:controllers\\diemthicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\khoacntt.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:khoacntt.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\models\\lichhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:models\\lichhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\models\\diemthi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:models\\diemthi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\models\\tintuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:models\\tintuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\models\\dto\\tintucuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:models\\dto\\tintucuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|g:\\khoacntt\\migrations\\20251205141002_adddiemthi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB002D38-6621-463F-B9BB-22F47843C079}|KhoaCNTT.csproj|solutionrelative:migrations\\20251205141002_adddiemthi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -62,11 +86,245 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "KhoaCNTT",
+              "DocumentMoniker": "G:\\KhoaCNTT\\KhoaCNTT.csproj",
+              "RelativeDocumentMoniker": "KhoaCNTT.csproj",
+              "ToolTip": "G:\\KhoaCNTT\\KhoaCNTT.csproj",
+              "RelativeToolTip": "KhoaCNTT.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-09T02:38:15.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DiemThiController.cs",
+              "DocumentMoniker": "G:\\KhoaCNTT\\Controllers\\DiemThiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DiemThiController.cs",
+              "ToolTip": "G:\\KhoaCNTT\\Controllers\\DiemThiController.cs",
+              "RelativeToolTip": "Controllers\\DiemThiController.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAwGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T14:09:30.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "G:\\KhoaCNTT\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "G:\\KhoaCNTT\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAiwGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T09:47:41.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LichThiController.cs",
+              "DocumentMoniker": "G:\\KhoaCNTT\\Controllers\\LichThiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LichThiController.cs",
+              "ToolTip": "G:\\KhoaCNTT\\Controllers\\LichThiController.cs",
+              "RelativeToolTip": "Controllers\\LichThiController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwDkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:30:40.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LichHocController.cs",
+              "DocumentMoniker": "G:\\KhoaCNTT\\Controllers\\LichHocController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LichHocController.cs",
+              "ToolTip": "G:\\KhoaCNTT\\Controllers\\LichHocController.cs",
+              "RelativeToolTip": "Controllers\\LichHocController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwEkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:29:07.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LichThi.cs",
+              "DocumentMoniker": "G:\\KhoaCNTT\\Models\\LichThi.cs",
+              "RelativeDocumentMoniker": "Models\\LichThi.cs",
+              "ToolTip": "G:\\KhoaCNTT\\Models\\LichThi.cs",
+              "RelativeToolTip": "Models\\LichThi.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:19:41.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TinTucController.cs",
+              "DocumentMoniker": "G:\\KhoaCNTT\\Controllers\\TinTucController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TinTucController.cs",
+              "ToolTip": "G:\\KhoaCNTT\\Controllers\\TinTucController.cs",
+              "RelativeToolTip": "Controllers\\TinTucController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwBgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:33:26.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\KhoaCNTT\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "G:\\KhoaCNTT\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAABAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:25:25.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "G:\\KhoaCNTT\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "G:\\KhoaCNTT\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-08T04:58:00.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "G:\\KhoaCNTT\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "G:\\KhoaCNTT\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-05T06:23:49.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "KhoaCNTT.http",
+              "DocumentMoniker": "G:\\KhoaCNTT\\KhoaCNTT.http",
+              "RelativeDocumentMoniker": "KhoaCNTT.http",
+              "ToolTip": "G:\\KhoaCNTT\\KhoaCNTT.http",
+              "RelativeToolTip": "KhoaCNTT.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-08T17:43:13.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthInfoController.cs",
+              "DocumentMoniker": "G:\\KhoaCNTT\\Controllers\\AuthInfoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthInfoController.cs",
+              "ToolTip": "G:\\KhoaCNTT\\Controllers\\AuthInfoController.cs",
+              "RelativeToolTip": "Controllers\\AuthInfoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T01:08:51.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "G:\\KhoaCNTT\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Models\\ApplicationUser.cs",
+              "ToolTip": "G:\\KhoaCNTT\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T09:40:02.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "G:\\KhoaCNTT\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "G:\\KhoaCNTT\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:22:37.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LichHoc.cs",
+              "DocumentMoniker": "G:\\KhoaCNTT\\Models\\LichHoc.cs",
+              "RelativeDocumentMoniker": "Models\\LichHoc.cs",
+              "ToolTip": "G:\\KhoaCNTT\\Models\\LichHoc.cs",
+              "RelativeToolTip": "Models\\LichHoc.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:18:48.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DiemThi.cs",
+              "DocumentMoniker": "G:\\KhoaCNTT\\Models\\DiemThi.cs",
+              "RelativeDocumentMoniker": "Models\\DiemThi.cs",
+              "ToolTip": "G:\\KhoaCNTT\\Models\\DiemThi.cs",
+              "RelativeToolTip": "Models\\DiemThi.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T14:08:10.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TinTucUploadDto.cs",
+              "DocumentMoniker": "G:\\KhoaCNTT\\Models\\DTo\\TinTucUploadDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTo\\TinTucUploadDto.cs",
+              "ToolTip": "G:\\KhoaCNTT\\Models\\DTo\\TinTucUploadDto.cs",
+              "RelativeToolTip": "Models\\DTo\\TinTucUploadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:57:55.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TinTuc.cs",
+              "DocumentMoniker": "G:\\KhoaCNTT\\Models\\TinTuc.cs",
+              "RelativeDocumentMoniker": "Models\\TinTuc.cs",
+              "ToolTip": "G:\\KhoaCNTT\\Models\\TinTuc.cs",
+              "RelativeToolTip": "Models\\TinTuc.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T06:21:50.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
               "Title": "20251205141002_AddDiemThi.cs",
               "DocumentMoniker": "G:\\KhoaCNTT\\Migrations\\20251205141002_AddDiemThi.cs",
               "RelativeDocumentMoniker": "Migrations\\20251205141002_AddDiemThi.cs",
@@ -76,150 +334,6 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-05T14:10:02.504Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "DiemThiController.cs",
-              "DocumentMoniker": "G:\\KhoaCNTT\\Controllers\\DiemThiController.cs",
-              "RelativeDocumentMoniker": "Controllers\\DiemThiController.cs",
-              "ToolTip": "G:\\KhoaCNTT\\Controllers\\DiemThiController.cs",
-              "RelativeToolTip": "Controllers\\DiemThiController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-05T14:09:30.613Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "DiemThi.cs",
-              "DocumentMoniker": "G:\\KhoaCNTT\\Models\\DiemThi.cs",
-              "RelativeDocumentMoniker": "Models\\DiemThi.cs",
-              "ToolTip": "G:\\KhoaCNTT\\Models\\DiemThi.cs",
-              "RelativeToolTip": "Models\\DiemThi.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAwAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-05T14:08:10.918Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "LichThi.cs",
-              "DocumentMoniker": "G:\\KhoaCNTT\\Models\\LichThi.cs",
-              "RelativeDocumentMoniker": "Models\\LichThi.cs",
-              "ToolTip": "G:\\KhoaCNTT\\Models\\LichThi.cs",
-              "RelativeToolTip": "Models\\LichThi.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAgwA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-05T06:19:41.59Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "G:\\KhoaCNTT\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "G:\\KhoaCNTT\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-12-05T06:23:49.167Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "TinTucController.cs",
-              "DocumentMoniker": "G:\\KhoaCNTT\\Controllers\\TinTucController.cs",
-              "RelativeDocumentMoniker": "Controllers\\TinTucController.cs",
-              "ToolTip": "G:\\KhoaCNTT\\Controllers\\TinTucController.cs",
-              "RelativeToolTip": "Controllers\\TinTucController.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAsAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-05T06:33:26.437Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "LichHocController.cs",
-              "DocumentMoniker": "G:\\KhoaCNTT\\Controllers\\LichHocController.cs",
-              "RelativeDocumentMoniker": "Controllers\\LichHocController.cs",
-              "ToolTip": "G:\\KhoaCNTT\\Controllers\\LichHocController.cs",
-              "RelativeToolTip": "Controllers\\LichHocController.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAQwD0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-05T06:29:07.223Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "LichThiController.cs",
-              "DocumentMoniker": "G:\\KhoaCNTT\\Controllers\\LichThiController.cs",
-              "RelativeDocumentMoniker": "Controllers\\LichThiController.cs",
-              "ToolTip": "G:\\KhoaCNTT\\Controllers\\LichThiController.cs",
-              "RelativeToolTip": "Controllers\\LichThiController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA+AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-05T06:30:40.936Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "G:\\KhoaCNTT\\Data\\ApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
-              "ToolTip": "G:\\KhoaCNTT\\Data\\ApplicationDbContext.cs",
-              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAIwA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-05T06:22:37.183Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "LichHoc.cs",
-              "DocumentMoniker": "G:\\KhoaCNTT\\Models\\LichHoc.cs",
-              "RelativeDocumentMoniker": "Models\\LichHoc.cs",
-              "ToolTip": "G:\\KhoaCNTT\\Models\\LichHoc.cs",
-              "RelativeToolTip": "Models\\LichHoc.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-05T06:18:48.303Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Program.cs",
-              "DocumentMoniker": "G:\\KhoaCNTT\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "G:\\KhoaCNTT\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAAACEAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-05T06:25:25.007Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "TinTuc.cs",
-              "DocumentMoniker": "G:\\KhoaCNTT\\Models\\TinTuc.cs",
-              "RelativeDocumentMoniker": "Models\\TinTuc.cs",
-              "ToolTip": "G:\\KhoaCNTT\\Models\\TinTuc.cs",
-              "RelativeToolTip": "Models\\TinTuc.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-05T06:21:50.305Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "TinTucUploadDto.cs",
-              "DocumentMoniker": "G:\\KhoaCNTT\\Models\\DTo\\TinTucUploadDto.cs",
-              "RelativeDocumentMoniker": "Models\\DTo\\TinTucUploadDto.cs",
-              "ToolTip": "G:\\KhoaCNTT\\Models\\DTo\\TinTucUploadDto.cs",
-              "RelativeToolTip": "Models\\DTo\\TinTucUploadDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-05T06:57:55.071Z"
             }
           ]
         }

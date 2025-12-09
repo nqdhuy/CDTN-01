@@ -136,4 +136,7 @@ G:\KhoaCNTT\obj\Debug\net8.0\refint\KhoaCNTT.dll
 G:\KhoaCNTT\obj\Debug\net8.0\KhoaCNTT.pdb
 G:\KhoaCNTT\obj\Debug\net8.0\KhoaCNTT.genruntimeconfig.cache
 G:\KhoaCNTT\obj\Debug\net8.0\ref\KhoaCNTT.dll
+G:\KhoaCNTT\obj\Debug\net8.0\KhoaCNTT.sourcelink.json
+G:\KhoaCNTT\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+G:\KhoaCNTT\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
 G:\KhoaCNTT\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

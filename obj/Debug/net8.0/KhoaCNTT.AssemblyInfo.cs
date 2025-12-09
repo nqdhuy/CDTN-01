@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("KhoaCNTT")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+74f2816394523784a7a3abc1f5e9e0137c9ebca2")]
 [assembly: System.Reflection.AssemblyProductAttribute("KhoaCNTT")]
 [assembly: System.Reflection.AssemblyTitleAttribute("KhoaCNTT")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
