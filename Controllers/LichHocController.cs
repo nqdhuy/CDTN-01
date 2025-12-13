@@ -58,18 +58,41 @@ namespace KhoaCNTT_API.Controllers
         [HttpPut("{id}")]
         public async Task<IActionResult> Update(int id, [FromBody] LichHoc model)
         {
+            if (!ModelState.IsValid) return BadRequest(ModelState);
+
+            // Nếu client gửi model.Id khác id trong route -> phản hồi BadRequest
+            if (model.Id != 0 && model.Id != id)
+            {
+                return BadRequest("Id trong body không khớp với id trong route.");
+            }
+
             var item = await _context.LichHocs.FindAsync(id);
             if (item == null) return NotFound("Không tìm thấy lịch học");
 
-            // GÁN TỪNG TRƯỜNG ↓↓↓ 
+            // GÁN TỪNG TRƯỜNG (KHÔNG GÁN Id) ↓↓↓ 
             item.MonHoc = model.MonHoc;
             item.Lop = model.Lop;
             item.ThoiGian = model.ThoiGian;
             item.GiangVien = model.GiangVien;
             item.PhongHoc = model.PhongHoc;
-            item.Id = model.Id;
+            // **LƯU Ý: không gán item.Id = model.Id;**
 
-            await _context.SaveChangesAsync();
+            try
+            {
+                await _context.SaveChangesAsync();
+            }
+            catch (DbUpdateConcurrencyException)
+            {
+                // kiểm tra lại xem entity có còn không
+                if (!await _context.LichHocs.AnyAsync(e => e.Id == id))
+                {
+                    return NotFound();
+                }
+                else
+                {
+                    throw;
+                }
+            }
 
             return Ok(item);
         }
